@@ -1,4 +1,11 @@
 ### RubyMine(操作方法)
+
+* 一つ前に戻る
+>  Ctrl + z
+
+* 一つ後に進む
+>  Ctrl + Shift + z
+
 * プロジェクト内検索
 > Ctrl + Shift + f
 
