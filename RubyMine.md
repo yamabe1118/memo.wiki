@@ -3,5 +3,7 @@
 > Ctrl + Shift + f
 
 * ファイル内検索
-> Commmand + f
+> Command + f
 
+* 定義位置へのジャンプ
+> Command + Click
